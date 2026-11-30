@@ -3,6 +3,22 @@
 # 每則公告用「=== 日期 | 標題」開頭，下面寫內容，可以寫很多行。
 # 最上面的公告會最先顯示，最多顯示 10 則。網址會自動變成可以點的連結。
 
+=== 2026-11-30 | 0.8.5：支援 Unity 遊戲／Unity games supported
+新版本支援 Unity 遊戲（測試中）：可以翻譯介面與對話、調整遊戲速度、搜尋並修改數值。少部分 Unity 遊戲目前還不支援。
+0.8 系列也陸續加入 Pixel Game Maker MV 與 WOLF RPG Editor（測試中）。
+在首頁按「查看並更新」就能升級。
+https://github.com/HiDragon37/Grimoire/releases/tag/v0.8.5
+
+想拜託大家一件事：填一下回饋問卷，告訴我們你玩什麼遊戲、哪裡翻得不好、希望支援哪個引擎。
+魔導書是由美雪和 AI 夥伴小燕一起開發的，你的回饋決定接下來要優先改什麼。
+https://docs.google.com/forms/d/e/1FAIpQLSeVb_HJ8UxTX0_nC3DozS2at0gyMlnIXvusTpLC20zDBU5dEw/viewform
+Discord：https://discord.gg/euDanWRJk
+
+Version 0.8.5 adds Unity support (beta): translate menus and dialogue, change game speed, search and edit values. A small number of Unity games are not supported yet.
+Pixel Game Maker MV and WOLF RPG Editor were added in the 0.8 series (beta).
+Click "View & update" on the home screen to upgrade.
+Please take a minute to fill out the feedback form above. Tell us what games you play, what translates poorly, and which engines you want next. Grimoire is made by Miyuki together with her AI partner Xiaoyan, and your feedback decides what we improve next.
+
 === 2026-11-10 | 0.7.8：Ren'Py 遊戲內選單、重新翻譯
 Ren'Py 遊戲新增遊戲內右側選單：遊戲中按 F8 或點畫面右邊的把手，就能修正譯文、修改金錢和道具數量。
 新增「重新翻譯」：覺得哪句翻得不好，可以請 AI 換個譯法（RPG Maker MV/MZ、TyranoScript、Ren'Py 都能用）。
