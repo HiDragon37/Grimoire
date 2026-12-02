@@ -1,4 +1,4 @@
-魔導書 Grimoire 0.8.5 測試版
+魔導書 Grimoire 0.8.6 測試版
 RPG Maker／TyranoScript／Ren'Py／SRPG Studio／Pixel Game Maker MV／WOLF RPG Editor／Unity 遊戲翻譯與修改工具（Windows 10/11 64 位元）
 
 【開始使用】
